@@ -1,0 +1,20 @@
+import {Outlet,Link} from 'react-router';
+
+function FrontLayout() {
+  return (
+    <>
+    <header className="d-flex gap-3">
+        <Link to="/" >首頁</Link>
+        <Link to="/products">產品列表</Link>
+        <Link to="/product/1">產品詳細頁</Link>
+        <Link to="/cart">購物車</Link>
+      </header>
+     <main>
+        <Outlet />
+     </main>
+     <footer></footer>
+    </>
+  );
+}
+
+export default FrontLayout;
