@@ -8,6 +8,7 @@ function FrontLayout() {
         <Link to="/products">產品列表</Link>
         <Link to="/product/1">產品詳細頁</Link>
         <Link to="/cart">購物車</Link>
+        <Link to="/login">登入頁</Link>
       </header>
      <main>
         <Outlet />
