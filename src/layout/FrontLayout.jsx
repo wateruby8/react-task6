@@ -1,19 +1,19 @@
-import {Outlet,Link} from 'react-router';
+import { Outlet, Link } from "react-router";
 
 function FrontLayout() {
   return (
     <>
-    <header className="d-flex gap-3">
-        <Link to="/" >首頁</Link>
+      <header className="d-flex gap-3">
+        <Link to="/">首頁</Link>
         <Link to="/products">產品列表</Link>
-        <Link to="/product/1">產品詳細頁</Link>
         <Link to="/cart">購物車</Link>
         <Link to="/login">登入頁</Link>
+         <Link to="/checkout">結帳</Link>
       </header>
-     <main>
+      <main>
         <Outlet />
-     </main>
-     <footer></footer>
+      </main>
+      <footer></footer>
     </>
   );
 }
